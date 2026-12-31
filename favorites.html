@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MELT Club — Favorites & Reviews</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="favorites.css" />
+    <link rel="stylesheet" href="theme.css">
+  </head>
+  <script src="theme.js"></script>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <a href="index.html" class="logo">
+        <h1>MELT</h1>
+        <span>— CLUB —</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <span class="divider">/</span>
+        <a href="products.html">Shop</a>
+        <span class="divider">/</span>
+        <a href="favorites.html" class="active">Favorites</a>
+        <span class="divider">/</span>
+        <a href="recipes.html">How It's Made</a>
+        <span class="divider">/</span>
+<a href="custom-box.html">Build a Box</a>
+<span class="divider">/</span>
+<a href="faq.html">FAQ</a>
+        <span class="divider">/</span>
+        <a href="about.html">About & Contact</a>
+      </nav>
+
+      <a href="products.html" class="shop-cta-btn">Order Now</a>
+    </header>
+
+    <main class="favorites-container">
+      <!-- FAVORITES HEADER -->
+      <section class="page-header">
+        <span class="badge">Most Loved</span>
+        <h2>Customer<br />Favorites.</h2>
+        <p>
+          The cookies our club members can't stop ordering—baked thick, soft,
+          and irresistibly gooey.
+        </p>
+      </section>
+
+      <!-- FAVORITE COOKIES GRID -->
+      <section class="favorites-grid" id="favorites-grid">
+        <!-- Populated by favorites.js -->
+      </section>
+
+      <!-- CUSTOMER REVIEWS SECTION -->
+      <section class="reviews-section">
+        <div class="reviews-header">
+          <span class="badge">Real Stories</span>
+          <h3>What Our Club Says</h3>
+          <div class="overall-rating">
+            <span class="stars">★★★★★</span>
+            <strong>4.9 / 5.0</strong>
+            <span class="review-count">(128+ verified reviews)</span>
+          </div>
+        </div>
+
+        <div class="reviews-grid" id="reviews-grid">
+          <!-- Populated by favorites.js -->
+        </div>
+      </section>
+    </main>
+
+    <!-- JavaScript Link -->
+    <script src="favorites.js"></script>
+  </body>
+</html>

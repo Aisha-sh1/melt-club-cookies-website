@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MELT Club — Build Your Own Box</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS Links -->
+  <link rel="stylesheet" href="custom-box.css">
+  <link rel="stylesheet" href="theme.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <h1>MELT</h1>
+      <span>— CLUB —</span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <span class="divider">/</span>
+      <a href="products.html">Shop</a>
+      <span class="divider">/</span>
+      <a href="favorites.html">Favorites</a>
+      <span class="divider">/</span>
+      <a href="recipes.html">How It's Made</a>
+      <span class="divider">/</span>
+      <a href="custom-box.html" class="active">Build a Box</a>
+      <span class="divider">/</span>
+<a href="faq.html">FAQ</a>
+      <span class="divider">/</span>
+      <a href="about.html">About & Contact</a>
+    </nav>
+
+    <a href="products.html" class="shop-cta-btn">Order Now</a>
+  </header>
+
+  <main class="builder-container">
+    <!-- HEADER -->
+    <section class="page-header">
+      <span class="badge">Custom Experience</span>
+      <h2>Build Your<br>Own Box.</h2>
+      <p>Pick your box size, tap your favorite cookies to fill it up, and enjoy a freshly baked assortment made just for you.</p>
+    </section>
+
+    <!-- BOX SIZE SELECTOR -->
+    <section class="size-selector">
+      <button class="size-btn active" data-size="4">Box of 4</button>
+      <button class="size-btn" data-size="6">Box of 6</button>
+      <button class="size-btn" data-size="8">Box of 8</button>
+    </section>
+
+    <!-- BUILDER LAYOUT -->
+    <section class="builder-layout">
+      <!-- LEFT: LIVE BOX PREVIEW -->
+      <div class="box-panel">
+        <div class="box-panel-header">
+          <div>
+            <h3>Your Custom Box</h3>
+            <span id="box-status-text">0 of 4 cookies selected</span>
+          </div>
+          <button id="clear-box-btn" class="clear-btn">Clear Box</button>
+        </div>
+
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+
+        <div class="box-slots" id="box-slots">
+          <!-- Populated dynamically by custom-box.js -->
+        </div>
+
+        <div class="box-summary">
+          <div class="price-row">
+            <span>Estimated Total</span>
+            <strong id="box-total">$0.00</strong>
+          </div>
+          <button id="complete-box-btn" class="complete-btn" disabled>Select 4 more to order</button>
+          <p id="box-feedback" class="box-feedback"></p>
+        </div>
+      </div>
+
+      <!-- RIGHT: COOKIE PICKER -->
+      <div class="picker-panel">
+        <h3>Choose Your Flavors</h3>
+        <div class="flavors-grid" id="flavors-grid">
+          <!-- Populated dynamically by custom-box.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- JavaScript Links -->
+  <script src="custom-box.js"></script>
+  <script src="theme.js"></script>
+</body>
+</html>

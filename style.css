@@ -1,0 +1,298 @@
+:root {
+  --bg-color: #F7F1E8;
+  --text-color: #2B170F;
+  --accent-color: #3F2317;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.5s ease, color 0.5s ease;
+  overflow-x: hidden;
+}
+
+/* === ÜST MENÜ === */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+  z-index: 100;
+  background: transparent;
+}
+
+.logo {
+  text-align: center;
+  line-height: 1;
+}
+
+.logo h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  font-weight: 800;
+}
+
+.logo span {
+  font-size: 0.65rem;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.nav-links {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: opacity 0.3s;
+}
+
+.nav-links a:hover {
+  opacity: 0.6;
+}
+
+.divider {
+  opacity: 0.4;
+}
+
+.cta-btn {
+  text-decoration: none;
+  background-color: var(--accent-color);
+  color: #F7F1E8;
+  padding: 10px 24px;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: transform 0.3s ease;
+}
+
+.cta-btn:hover {
+  transform: scale(1.05);
+}
+
+/* === ANA SCROLLYTELLING YAPI === */
+.scrolly-container {
+  position: relative;
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  display: flex;
+}
+
+/* Sol Tarafta Kayan Metinler */
+.steps-wrapper {
+  width: 45%;
+  padding-left: 60px;
+  position: relative;
+  z-index: 10;
+}
+
+.step {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.step-content {
+  max-width: 440px;
+}
+
+.step-badge {
+  display: inline-block;
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  font-weight: 600;
+  opacity: 0.7;
+  margin-bottom: 14px;
+}
+
+.step-content h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 4rem;
+  font-weight: 800;
+  line-height: 1.02;
+  margin-bottom: 20px;
+}
+
+.step-content p {
+  font-size: 1.05rem;
+  line-height: 1.65;
+  opacity: 0.88;
+  margin-bottom: 28px;
+}
+
+.learn-btn {
+  display: inline-block;
+  text-decoration: none;
+  color: inherit;
+  border: 1.5px solid currentColor;
+  padding: 12px 30px;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.learn-btn:hover {
+  background-color: var(--text-color);
+  color: var(--bg-color);
+}
+
+/* Sağ Tarafta Sabit Duran Görsel Alanı */
+.sticky-visual-wrapper {
+  position: sticky;
+  top: 0;
+  right: 0;
+  width: 55%;
+  height: 100vh;
+  order: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.smore-stage {
+  position: relative;
+  width: 520px;
+  height: 520px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Tüm Görsel Katmanları (JS tarafından anlık kontrol edilir) */
+.layer {
+  position: absolute;
+  object-fit: contain;
+  will-change: transform, opacity;
+  filter: drop-shadow(0 20px 22px rgba(0, 0, 0, 0.32));
+}
+
+/* Boyutlar ve Z-Index Sıralaması (Tabak ile Orantılı) */
+.layer-plate {
+  width: 510px;
+  z-index: 1;
+}
+
+.layer-cookie-bottom {
+  width: 340px;
+  z-index: 2;
+}
+
+.layer-choco {
+  width: 240px;
+  z-index: 3;
+}
+
+.layer-melted-choco {
+  width: 300px;
+  z-index: 3;
+}
+
+.layer-marshmallow {
+  width: 190px;
+  z-index: 4;
+}
+
+.layer-melted-marsh {
+  width: 260px;
+  z-index: 4;
+}
+
+.layer-cookie-top {
+  width: 335px;
+  z-index: 5;
+}
+
+/* Mobil Uyum */
+@media (max-width: 900px) {
+  .navbar {
+    padding: 16px 24px;
+  }
+  .nav-links {
+    display: none;
+  }
+  .scrolly-container {
+    flex-direction: column;
+  }
+  .sticky-visual-wrapper {
+    width: 100%;
+    height: 45vh;
+    order: 0;
+    z-index: 5;
+  }
+  .smore-stage {
+    transform: scale(0.62);
+  }
+  .steps-wrapper {
+    width: 100%;
+    padding: 0 24px;
+    text-align: center;
+  }
+  .step {
+    min-height: 75vh;
+    align-items: flex-end;
+    padding-bottom: 60px;
+    justify-content: center;
+  }
+  .step-content h2 {
+    font-size: 2.8rem;
+  }
+}
+
+/* === ANA SAYFA (index.html) DARK MODE UYUMU === */
+body.dark-mode {
+  background-color: #1A120D !important;
+  color: #F5ECE1 !important;
+}
+
+body.dark-mode .navbar,
+body.dark-mode header {
+  background-color: rgba(26, 18, 13, 0.92) !important;
+  border-bottom-color: rgba(245, 236, 225, 0.14) !important;
+}
+
+/* Navbar içindeki logo ve linklerin görünür olması için */
+body.dark-mode .logo,
+body.dark-mode .logo h1,
+body.dark-mode .logo span,
+body.dark-mode .nav-links a,
+body.dark-mode .divider {
+  color: #F5ECE1 !important;
+}
+
+/* Ana sayfadaki başlık, açıklama ve adım yazıları */
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode p,
+body.dark-mode span {
+  color: #F5ECE1;
+}
+
+/* Sağdaki buton yazısının okunaklı kalması için */
+body.dark-mode .navbar a[class*="btn"],
+body.dark-mode .navbar button:not(.theme-toggle-btn) {
+  color: #1A120D !important;
+}

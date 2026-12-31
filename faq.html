@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MELT Club — FAQ & Delivery Info</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS Links -->
+  <link rel="stylesheet" href="faq.css">
+  <link rel="stylesheet" href="theme.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <h1>MELT</h1>
+      <span>— CLUB —</span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <span class="divider">/</span>
+      <a href="products.html">Shop</a>
+      <span class="divider">/</span>
+      <a href="favorites.html">Favorites</a>
+      <span class="divider">/</span>
+      <a href="recipes.html">How It's Made</a>
+      <span class="divider">/</span>
+      <a href="custom-box.html">Build a Box</a>
+      <span class="divider">/</span>
+      <a href="faq.html" class="active">FAQ</a>
+      <span class="divider">/</span>
+      <a href="about.html">About & Contact</a>
+    </nav>
+
+    <a href="products.html" class="shop-cta-btn">Order Now</a>
+  </header>
+
+  <main class="faq-container">
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+      <span class="badge">Need Help?</span>
+      <h2>FAQ &<br>Delivery Info.</h2>
+      <p>Everything you need to know about our daily bakes, shipping times, reheating tips, and allergens.</p>
+    </section>
+
+    <!-- DELIVERY HIGHLIGHTS -->
+    <section class="delivery-cards">
+      <div class="delivery-card">
+        <div class="delivery-icon">🔥</div>
+        <h3>Baked Fresh Daily</h3>
+        <p>Every order is baked the same morning it ships—never frozen or stored on shelves.</p>
+      </div>
+      <div class="delivery-card">
+        <div class="delivery-icon">📦</div>
+        <h3>Protective Packaging</h3>
+        <p>Individually wrapped cookies tucked inside cushioned, matte cream gift boxes.</p>
+      </div>
+      <div class="delivery-card">
+        <div class="delivery-icon">🚚</div>
+        <h3>Fast Local & Express</h3>
+        <p>Same-day courier delivery in Istanbul or next-day express shipping nationwide.</p>
+      </div>
+    </section>
+
+    <!-- CATEGORY FILTER TABS -->
+    <section class="faq-filters" id="faq-filters">
+      <button class="filter-btn active" data-category="all">All Questions</button>
+      <button class="filter-btn" data-category="delivery">Delivery & Shipping</button>
+      <button class="filter-btn" data-category="care">Storage & Reheating</button>
+      <button class="filter-btn" data-category="ingredients">Allergens & Ingredients</button>
+    </section>
+
+    <!-- ACCORDION LIST -->
+    <section class="faq-list" id="faq-list">
+      <!-- Populated by faq.js -->
+    </section>
+
+    <!-- STILL HAVE QUESTIONS CTA -->
+    <section class="help-cta">
+      <h3>Still have a question?</h3>
+      <p>Our kitchen team is happy to help with custom orders, events, or ingredient details.</p>
+      <a href="about.html" class="contact-cta-btn">Contact Us →</a>
+    </section>
+  </main>
+
+  <!-- JavaScript Links -->
+  <script src="faq.js"></script>
+  <script src="theme.js"></script>
+</body>
+</html>
