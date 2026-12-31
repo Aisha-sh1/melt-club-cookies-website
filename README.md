@@ -1,3 +1,4 @@
+<img width="2688" height="1512" alt="Gemini_Generated_Image_7461e32edbc964dc" src="https://github.com/user-attachments/assets/73fe79c8-8589-48a5-925b-01c77e2144e3" />
 # 🍪 MELT Club — Boutique Cookie Website
 
 A dynamic, fully responsive, and interactive multi-page web application for a craft cookie bakery. Built entirely from scratch using semantic HTML5, modern CSS3 (CSS Variables, Flexbox, CSS Grid), and Vanilla JavaScript.
